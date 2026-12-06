@@ -23,6 +23,7 @@ const CACHE = PREFIX + VERSIE;
 // Bestanden voor offline gebruik. Zonder ?v=... : de versie zit al in CACHE.
 const BESTANDEN = [
     "./", "./index.html", "./styles.css",
+    "./nac-stats.js",
     "./data.js", "./app.js", "./favorieten.js", "./videos.js",
     "./nac-logo.png", "./manifest.json", "./versie.json",
     "./icon-192-optimized.png", "./apple-touch-icon-optimized.png",
