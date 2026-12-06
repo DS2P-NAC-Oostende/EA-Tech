@@ -36,7 +36,7 @@
     // ---------- Instellen ----------
 
     // Hier het adres van de Apps Script-webapp invullen (eindigt op /exec).
-    var EINDPUNT = "VUL_HIER_HET_APPS_SCRIPT_ADRES_IN";
+    var EINDPUNT = "https://script.google.com/macros/s/AKfycbx_SXeLWHj86bRZi9Q63i9ZbAXRTyF7XW-4SR8UNvPT85erlZwpmmTYfAe2ZVH3-2bRcQ/exec";
 
     // Welk stuk van het webadres hoort bij welke app. Staat de app ergens
     // anders, dan valt hij terug op "onbekend" en zie je dat in de admin.
@@ -103,7 +103,7 @@
         }
         return "onbekend";
     }
-
+    
     function welkePagina() {
         var pad = location.pathname;
         // Een adres dat op / eindigt is het beginscherm. Zonder deze regel
