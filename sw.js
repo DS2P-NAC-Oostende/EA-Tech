@@ -16,7 +16,7 @@
 // zichzelf. Dat is de garantie.
 // =============================================================
 
-const VERSIE = "2026-12-06-1255-d5b96bd";            // ROBOT-VERSIE (niet met de hand wijzigen)
+const VERSIE = "2026-12-06-1256-d5b96bd";            // ROBOT-VERSIE (niet met de hand wijzigen)
 const PREFIX = "eatech-";      // eigen opslag: alle apps op dit adres delen een opslag
 const CACHE = PREFIX + VERSIE;
 
